@@ -1,0 +1,17 @@
+import datetime
+
+def sapa_user():
+    nama = input("Masukkan nama Anda: ")
+    jam = datetime.datetime.now().hour
+    
+    if jam < 12:
+        suasana = "Selamat Pagi"
+    elif jam < 18:
+        suasana = "Selamat Siang"
+    else:
+        suasana = "Selamat Malam"
+        
+    print(f"Halo {nama}, {suasana}! Script ini berjalan dengan lancar.")
+
+if __name__ == "__main__":
+    sapa_user()
